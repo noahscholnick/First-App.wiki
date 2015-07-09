@@ -1,5 +1,5 @@
  Objective
-    The purpose of this app is to help people find out what to do on a given night!
+    The purpose of this app is to help people find out what to do on a given night
 
  Audience
     this app targets people ages 16- 40, who are looking to go out at night, find the right restaurants.  
